@@ -1,0 +1,20 @@
+{
+  "name": "quiz-app",
+  "version": "1.0.0",
+  "description": "TypeScript Quiz Applicatie - Eindopdracht SCRIPTING2",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "quiz1": "node dist/index.js src/data/quiz1.json",
+    "quiz2": "node dist/index.js src/data/quiz2.json"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "@types/prompt-sync": "^4.2.0",
+    "typescript": "^5.0.0"
+  }
+}
